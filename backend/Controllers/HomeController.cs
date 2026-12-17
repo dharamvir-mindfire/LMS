@@ -21,5 +21,5 @@ public class HomeController : ControllerBase
     public async Task<IActionResult> GetStats() => this.ToActionResult(await _homeService.GetStatsAsync(User.GetUserId()));
 
     [HttpGet("test-url-deploy")]
-    public async Task<IActionResult> GetStats() => this.ToActionResult(await _homeService.GetStatsAsync(User.GetUserId()));
+    public async Task<IActionResult> GetStats1() => this.ToActionResult(await _homeService.GetStatsAsync(User.GetUserId()));
 }
