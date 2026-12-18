@@ -9,10 +9,6 @@ on:
       - 'main'
   workflow_dispatch:
 
-defaults:
-  run:
-    working-directory: backend
-
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -25,7 +21,7 @@ jobs:
       - name: Set up .NET Core
         uses: actions/setup-dotnet@v4
         with:
-          dotnet-version: '10.0'
+          dotnet-version: '10.x'
 
       - name: Build with dotnet
         run: dotnet build --configuration Release
@@ -55,7 +51,7 @@ jobs:
       - name: Login to Azure
         uses: azure/login@v2
         with:
-          client-id: "0b809e17-340c-4266-8a27-08daf21ed422"
+          client-id: "92198427-96b5-4a9c-acb2-7ded456a254c"
           tenant-id: "08ac3a77-855d-4ef9-805c-01d4973a7380"
           subscription-id: "9bf731ff-21dd-4c63-992f-b099eec14827"
 
